@@ -1,0 +1,70 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stock-risk-copilot"
+version = "0.1.0"
+description = "Personal portfolio risk briefing CLI"
+requires-python = ">=3.8"
+dependencies = [
+  "beautifulsoup4==4.15.0",
+  "finance-datareader==0.9.94",
+  "plotly==6.8.0",
+  "pykrx==1.0.51",
+]
+
+[project.optional-dependencies]
+dev = [
+  "coverage==7.6.1",
+  "mypy==1.14.1",
+  "pytest==8.3.5",
+  "ruff==0.11.13",
+]
+
+[project.scripts]
+stockrisk = "stockrisk.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+target-version = "py38"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "C4", "SIM"]
+ignore = ["UP006", "UP007", "UP031", "UP032", "UP037"]
+
+[tool.mypy]
+python_version = "3.8"
+mypy_path = "src"
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_unreachable = true
+no_implicit_optional = true
+disallow_untyped_defs = true
+
+[[tool.mypy.overrides]]
+module = [
+  "FinanceDataReader",
+  "plotly",
+  "plotly.*",
+  "pykrx",
+  "pykrx.*",
+]
+ignore_missing_imports = true
+
+[tool.coverage.run]
+source = ["src/stockrisk"]
+omit = [
+  "src/stockrisk/collectors/*",
+]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true

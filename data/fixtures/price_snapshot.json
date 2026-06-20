@@ -1,0 +1,97 @@
+{
+  "as_of": "2026-06-13T09:00:00+09:00",
+  "source": "fixture",
+  "prices": [
+    {
+      "symbol": "USD/KRW",
+      "name": "US Dollar Korean Won",
+      "market": "FX",
+      "currency": "KRW",
+      "price": 1527.0,
+      "previous": 1519.0,
+      "as_of": "2026-06-13",
+      "source": "fixture"
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "market": "US",
+      "currency": "USD",
+      "price": 238.55,
+      "previous": 236.8,
+      "as_of": "2026-06-12",
+      "source": "fixture"
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "market": "US",
+      "currency": "USD",
+      "price": 360.0,
+      "previous": 357.2,
+      "as_of": "2026-06-12",
+      "source": "fixture"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "market": "US",
+      "currency": "USD",
+      "price": 205.0,
+      "previous": 202.1,
+      "as_of": "2026-06-12",
+      "source": "fixture"
+    },
+    {
+      "symbol": "VTI",
+      "name": "Vanguard Total Stock Market ETF",
+      "market": "US",
+      "currency": "USD",
+      "price": 366.0,
+      "previous": 364.5,
+      "as_of": "2026-06-12",
+      "source": "fixture"
+    },
+    {
+      "symbol": "QQQM",
+      "name": "Invesco NASDAQ 100 ETF",
+      "market": "US",
+      "currency": "USD",
+      "price": 297.0,
+      "previous": 295.6,
+      "as_of": "2026-06-12",
+      "source": "fixture"
+    },
+    {
+      "symbol": "QQQ",
+      "name": "Invesco QQQ Trust",
+      "market": "US",
+      "currency": "USD",
+      "price": 721.34,
+      "previous": 718.0,
+      "as_of": "2026-06-12",
+      "source": "fixture"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "market": "US",
+      "currency": "USD",
+      "price": 390.74,
+      "previous": 389.1,
+      "as_of": "2026-06-12",
+      "source": "fixture"
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "market": "US",
+      "currency": "USD",
+      "price": 406.43,
+      "previous": 397.5,
+      "as_of": "2026-06-12",
+      "source": "fixture"
+    }
+  ],
+  "missing": []
+}

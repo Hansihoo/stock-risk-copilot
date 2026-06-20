@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-06-13T09:00:00+09:00",
+  "filings": {
+    "005930": {
+      "status": "000",
+      "message": "정상",
+      "list": [
+        {
+          "corp_code": "00126380",
+          "corp_name": "삼성전자",
+          "stock_code": "005930",
+          "corp_cls": "Y",
+          "report_nm": "주요사항보고서(자기주식취득결정)",
+          "rcept_no": "20260612000123",
+          "flr_nm": "삼성전자",
+          "rcept_dt": "20260612"
+        }
+      ]
+    },
+    "000660": {
+      "status": "000",
+      "message": "정상",
+      "list": [
+        {
+          "corp_code": "00164779",
+          "corp_name": "SK하이닉스",
+          "stock_code": "000660",
+          "corp_cls": "Y",
+          "report_nm": "분기보고서",
+          "rcept_no": "20260610000456",
+          "flr_nm": "SK하이닉스",
+          "rcept_dt": "20260610"
+        }
+      ]
+    }
+  }
+}

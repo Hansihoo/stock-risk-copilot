@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-06-13T09:00:00+09:00",
+  "submissions": {
+    "NVDA": {
+      "cik": "0001045810",
+      "name": "NVIDIA CORP",
+      "filings": {
+        "recent": {
+          "accessionNumber": ["0001045810-26-000123", "0001045810-26-000111"],
+          "filingDate": ["2026-06-12", "2026-05-29"],
+          "reportDate": ["2026-06-12", "2026-04-30"],
+          "form": ["8-K", "10-Q"],
+          "primaryDocument": ["nvda-20260612.htm", "nvda-20260430.htm"],
+          "primaryDocDescription": ["Current report", "Quarterly report"]
+        }
+      }
+    },
+    "AAPL": {
+      "cik": "0000320193",
+      "name": "Apple Inc.",
+      "filings": {
+        "recent": {
+          "accessionNumber": ["0000320193-26-000077"],
+          "filingDate": ["2026-06-02"],
+          "reportDate": ["2026-05-30"],
+          "form": ["10-Q"],
+          "primaryDocument": ["aapl-20260530.htm"],
+          "primaryDocDescription": ["Quarterly report"]
+        }
+      }
+    },
+    "MSFT": {
+      "cik": "0000789019",
+      "name": "MICROSOFT CORP",
+      "filings": {
+        "recent": {
+          "accessionNumber": ["0000789019-26-000088"],
+          "filingDate": ["2026-06-10"],
+          "reportDate": ["2026-06-10"],
+          "form": ["8-K"],
+          "primaryDocument": ["msft-20260610.htm"],
+          "primaryDocDescription": ["Current report"]
+        }
+      }
+    }
+  }
+}

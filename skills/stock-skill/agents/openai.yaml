@@ -1,0 +1,4 @@
+interface:
+  display_name: "주식 스킬"
+  short_description: "한국어 기업명 중심 개인 주식 위험 브리핑"
+  default_prompt: "Use $stock-skill when I say 주식 스킬 to review my portfolio in Korean company names."

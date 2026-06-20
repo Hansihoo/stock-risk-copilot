@@ -1,0 +1,5 @@
+ticker,name,market,sector,theme,weight,currency
+SAMPLE-KR-TECH,Sample Korea Tech,KR,기술주,샘플기술,25,KRW
+SAMPLE-US-GROWTH,Sample US Growth,US,성장주,샘플성장,25,USD
+SAMPLE-GLOBAL-ETF,Sample Global ETF,US,ETF,샘플ETF,25,USD
+SAMPLE-DEFENSIVE,Sample Defensive Asset,KR,방어자산,샘플방어,25,KRW
